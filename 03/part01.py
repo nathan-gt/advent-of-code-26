@@ -12,7 +12,7 @@ def squaresCreated(i: int, j: int):
     possibleLengths = []
     squares = 0
     for k in range(j+1, len(grid[i])):
-        if grid[i][k] == "#":
+        if isTree(grid[i][k]):
             possibleLengths.append(k - j)
     for length in possibleLengths:
         try:
